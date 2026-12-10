@@ -4,7 +4,7 @@ def average(values):
     total = 0
     for n in values:
         total = total + n
-    result = total / 4
+    result = total /  len(values)
     return result
 
 print("Сумма:", sum(numbers))
